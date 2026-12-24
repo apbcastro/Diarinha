@@ -1453,7 +1453,7 @@
       document.getElementById("resAdicDesloc").textContent = formatBRL(ADIC_DESLOCAMENTO);
       document.getElementById("resAdicRio").textContent = rioInfo.resumo;
       document.getElementById("resDiasUteis").textContent = String(diasUteis);
-      document.getElementById("resDescontoAux").textContent = `− ${formatBRL(descontoAux)}`;
+      document.getElementById("resDescontoAux").textContent = `${formatBRL(descontoAux)}`;
       document.getElementById("resHotelTotal").textContent = formatBRL(hotelTotal);
       document.getElementById("resDeslocTotal").textContent = formatBRL(deslocTotal);
       document.getElementById("resAlimTotal").textContent = formatBRL(alimTotal);
@@ -1466,7 +1466,7 @@
         `Diária unitária: ${formatBRL(diariaUnit)} | Qtd: ${qtdDiarias.toFixed(1).replace(".", ",")} | Total: ${formatBRL(totalDiarias)}`,
         `Adicional deslocamento (1x): ${formatBRL(ADIC_DESLOCAMENTO)}`,
         `Adicional Rio de Janeiro: ${rioInfo.resumo}`,
-        `Desconto auxílio-alimentação (${diasUteis} dias úteis): -${formatBRL(descontoAux)}`,
+        `Desconto auxílio-alimentação (${diasUteis} dias úteis): ${formatBRL(descontoAux)}`,
         `Valor líquido da viagem: ${formatBRL(netViagem)}`,
         `Hotel total: ${formatBRL(hotelTotal)} | Deslocamento: ${formatBRL(deslocTotal)} | Alimentação: ${formatBRL(alimTotal)}`,
         `Total despesas (incl. adicional RJ): ${formatBRL(despesas)}`,
