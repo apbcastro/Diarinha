@@ -335,6 +335,12 @@
       margin-bottom: 6px;
     }
 
+    .field-hint {
+      margin: -2px 0 8px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
     .date-control {
       display: flex;
       align-items: stretch;
@@ -882,6 +888,7 @@
 
             <div>
               <label for="deslocTotal" class="field-label">Deslocamento local total</label>
+              <div class="field-hint">(casa/aeroporto/casa e carros de aplicativos)</div>
               <div class="money-wrap">
                 <span class="money-prefix">R$</span>
                 <input type="text" id="deslocTotal" class="input-money" inputmode="decimal" placeholder="0,00" />
