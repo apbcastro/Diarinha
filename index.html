@@ -657,6 +657,17 @@
       font-size: 0.88rem;
     }
 
+    .hotel-max-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--sky-soft);
+      border: 1px solid var(--sky-border);
+      color: var(--royal-dark);
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
     .row-line {
       display: flex;
       justify-content: space-between;
@@ -972,7 +983,10 @@
             <div class="row-line"><span>Hotel total</span><span id="resHotelTotal">R$ 0,00</span></div>
             <div class="row-line"><span>Deslocamento local</span><span id="resDeslocTotal">R$ 0,00</span></div>
             <div class="row-line"><span>Alimentação total</span><span id="resAlimTotal">R$ 0,00</span></div>
-            <div class="row-line"><span>Hotel máx. sugerido/noite</span><span id="resHotelMax">R$ 0,00</span></div>
+          </div>
+
+          <div class="hotel-max-box" role="status" aria-live="polite">
+            Valor máx. de hospedagem sugerida: <strong id="resHotelMax">R$ 0,00</strong>
           </div>
 
           <button type="button" id="btnCopiar" class="btn-copy">Copiar Resumo</button>
